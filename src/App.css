@@ -1,0 +1,50 @@
+/* #root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+} */
+.CollapsibleContent[data-state="open"] {
+  animation: slideDown 400ms ease-out;
+}
+.CollapsibleContent[data-state="closed"] {
+  animation: slideUp 400ms ease-out;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 10%;
+    transform: translateY(-1rem);
+  }
+}
+
+@keyframes slideUp {
+  to {
+    opacity: 10%;
+    transform: translateY(-1rem);
+  }
+}
+
+:root {
+  --color-primary: #E78311; /* heading, button */
+  --color-secondary: #2196f3; 
+  --color-optional: #fff; /* text */
+  --color-text-primary: #000; /* text*/
+  --color-text-secondary: #5b5c60; /* gray-700*/
+  --color-text-optional: #F3F4F6; /* gray-100*/
+  --color-text-optional2: #251dc2;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
